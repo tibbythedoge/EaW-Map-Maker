@@ -52,4 +52,4 @@ A map maker for **Star Wars: Empire at War** and **Forces of Corruption** land a
 
 See the [release notes](../../releases) for what changed in each version.
 
-Built on *Empire at War: Browser Edition* by Glenn332 and *Admiral's Directive* by hostileninja. Free software under the GNU GPL version 3. Star Wars is a trademark of Lucasfilm Ltd.; this is a fan project, not affiliated with Lucasfilm, Disney or Electronic Arts.
+Based on code from *Empire at War: Browser Edition* by Glenn332 and *Admiral's Directive* by hostileninja. Free software under the GNU GPL version 3. Star Wars is a trademark of Lucasfilm Ltd.; this is a fan project, not affiliated with Lucasfilm, Disney or Electronic Arts.
